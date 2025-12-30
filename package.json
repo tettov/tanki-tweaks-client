@@ -22,10 +22,12 @@
         "@electron-forge/cli": "7.6.0",
         "@electron-forge/maker-deb": "7.6.0",
         "@electron-forge/maker-dmg": "7.6.0",
+        "@electron-forge/maker-rpm": "7.6.0",
         "@electron-forge/maker-squirrel": "7.6.0",
         "@electron-forge/plugin-fuses": "7.6.0",
         "@electron-forge/publisher-github": "7.6.0",
         "@electron-forge/shared-types": "7.6.0",
+        "@reforged/maker-appimage": "5.1.1",
         "@tsconfig/node22": "22.0.0",
         "@types/minimist": "1.2.5",
         "@types/node": "22.10.2",
@@ -45,12 +47,15 @@
         "make": "electron-forge make",
         "make-windows": "npm run make -- --platform=win32 --arch=x64,arm64",
         "make-macos": "npm run make -- --platform=darwin --arch=x64,arm64",
+        "make-linux": "npm run make -- --platform=linux --arch=x64",
         "publish": "electron-forge publish",
         "publish-windows-x64": "npm run publish -- --platform=win32 --arch=x64",
         "publish-windows-arm64": "npm run publish -- --platform=win32 --arch=arm64",
         "publish-windows": "npm run publish-windows-x64",
         "publish-macos-x64": "npm run publish -- --platform=darwin --arch=x64",
         "publish-macos-arm64": "npm run publish -- --platform=darwin --arch=arm64",
-        "publish-macos": "npm run publish-macos-x64 && npm run publish-macos-arm64"
+        "publish-macos": "npm run publish-macos-x64 && npm run publish-macos-arm64",
+        "publish-linux-x64": "npm run publish -- --platform=linux --arch=x64",
+        "publish-linux": "npm run publish-linux-x64"
     }
 }
