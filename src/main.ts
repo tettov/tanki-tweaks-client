@@ -42,7 +42,7 @@ const GPU_SWITCHES = [
 
 const options = parseArgs(process.argv.slice(1));
 
-const main = async () => {
+const main = async (): Promise<void> => {
     Object.assign(console, log.functions);
 
     if (require('electron-squirrel-startup')) {
