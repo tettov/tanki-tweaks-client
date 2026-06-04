@@ -197,3 +197,4 @@ dist
 
 /build/
 /out/
+package-lock.json
