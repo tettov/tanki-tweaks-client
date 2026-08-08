@@ -61,6 +61,25 @@ export default {
             })
         },
         {
+            name: "@electron-forge/maker-rpm",
+            config: (arch: string) => ({
+                options: {
+                    icon: "./resources/icons/icon.png",
+                    categories: ["Game"],
+                    homepage: "https://tanki.space/tweaks",
+                }
+            })
+        },
+        {
+            name: "@reforged/maker-appimage",
+            config: {
+                options: {
+                    icon: "./resources/icons/icon.png",
+                    categories: ["Game"],
+                }
+            }
+        },
+        {
             name: "@electron-forge/maker-dmg",
             config: (arch: string) => ({
                 name: `to-${packageJSON.version}-darwin-${arch}`,
